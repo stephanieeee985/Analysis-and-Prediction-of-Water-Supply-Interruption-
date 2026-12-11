@@ -1,0 +1,300 @@
+date,water_availability_status,interruption_occurred,interruption_start_time,interruption_end_time,interruption_duration_hours,reported_cause,pump_equipment_status,maintenance_activity,affected_area_zone,next_day_interruption
+2025-01-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-01-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-01-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-01-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-01-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-01-06,Not Available,1,16:46,22:18,5.54,Pump Failure,Fault,No,Zone 3,0.0
+2025-01-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-01-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-01-09,Partial,1,14:21,17:14,2.89,Leakage,Operational,No,Zone 2,0.0
+2025-01-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-01-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-01-12,Not Available,1,11:21,15:28,4.12,Power Interruption,Fault,No,Zone 4,0.0
+2025-01-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-01-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-01-15,Partial,1,18:26,19:53,1.46,Pump Failure,Fault,No,Zone 3,0.0
+2025-01-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-01-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-01-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-01-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-01-20,Partial,1,14:46,17:55,3.16,Power Interruption,Fault,No,Zone 3,0.0
+2025-01-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-01-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-01-23,Partial,1,16:33,17:57,1.4,Power Interruption,Fault,No,Zone 3,0.0
+2025-01-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-01-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-01-26,Not Available,1,09:59,15:27,5.47,Pump Failure,Fault,Yes,Zone 4,1.0
+2025-01-27,Partial,1,06:33,09:53,3.34,Pump Failure,Fault,No,Zone 4,0.0
+2025-01-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-01-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-01-30,Partial,1,07:43,08:42,0.99,Power Interruption,Fault,No,Zone 1,1.0
+2025-01-31,Not Available,1,08:18,13:07,4.83,Low Water Level,Operational,No,Zone 3,1.0
+2025-02-01,Partial,1,10:29,11:42,1.23,Power Interruption,Fault,No,Zone 3,0.0
+2025-02-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-02-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-02-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-02-05,Not Available,1,08:43,14:07,5.41,Maintenance,Operational,Yes,Zone 2,0.0
+2025-02-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-02-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-02-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-02-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-02-12,Partial,1,07:19,10:51,3.54,Pump Failure,Fault,Yes,Zone 3,0.0
+2025-02-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-02-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-02-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-02-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-02-17,Partial,1,13:03,14:15,1.2,Maintenance,Operational,Yes,Zone 1,0.0
+2025-02-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-02-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-02-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-02-24,Partial,1,09:33,12:55,3.38,Leakage,Operational,Yes,Zone 3,0.0
+2025-02-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-02-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-02-28,Partial,1,06:33,07:33,1.0,Maintenance,Operational,Yes,Zone 3,0.0
+2025-03-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-03-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-03-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-03-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-03-07,Partial,1,07:05,07:59,0.9,Pump Failure,Fault,No,Zone 3,0.0
+2025-03-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-03-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-03-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-03-12,Partial,1,18:14,21:41,3.45,Leakage,Operational,Yes,Zone 1,1.0
+2025-03-13,Not Available,1,16:02,23:52,7.84,Power Interruption,Fault,No,Zone 1,0.0
+2025-03-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-03-16,Not Available,1,05:40,13:16,7.6,Power Interruption,Fault,Yes,Zone 2,0.0
+2025-03-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-03-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-03-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-03-21,Not Available,1,15:58,20:14,4.28,Power Interruption,Fault,No,Zone 2,0.0
+2025-03-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-03-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-03-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-03-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-03-27,Not Available,1,06:10,18:10,12.0,Pump Failure,Fault,No,Zone 4,0.0
+2025-03-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-03-29,Partial,1,15:27,17:03,1.6,Power Interruption,Fault,No,Zone 1,0.0
+2025-03-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-03-31,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-04-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-04-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-04-08,Partial,1,06:19,10:11,3.87,Low Water Level,Operational,Yes,Zone 2,0.0
+2025-04-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-04-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-04-11,Partial,1,07:10,09:38,2.48,Power Interruption,Fault,Yes,Zone 2,0.0
+2025-04-12,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-04-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-04-16,Not Available,1,16:38,04:38,12.0,Power Interruption,Fault,No,Zone 3,1.0
+2025-04-17,Partial,1,06:50,10:29,3.65,Pump Failure,Fault,Yes,Zone 2,1.0
+2025-04-18,Not Available,1,17:19,21:29,4.18,Leakage,Operational,No,Zone 4,0.0
+2025-04-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-04-20,Partial,1,15:50,19:12,3.37,Low Water Level,Operational,No,Zone 2,0.0
+2025-04-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-04-22,Partial,1,08:20,12:09,3.83,Pump Failure,Fault,No,Zone 2,0.0
+2025-04-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-04-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-04-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-05-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-05-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-05-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-05-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-05-07,Not Available,1,15:08,20:10,5.04,Leakage,Operational,No,Zone 1,0.0
+2025-05-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-05-12,Partial,1,13:00,14:43,1.73,Low Water Level,Operational,No,Zone 3,0.0
+2025-05-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-05-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-05-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-05-17,Not Available,1,15:25,23:19,7.9,Power Interruption,Fault,No,Zone 1,0.0
+2025-05-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-05-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-05-22,Not Available,1,09:44,15:42,5.97,Power Interruption,Fault,No,Zone 2,0.0
+2025-05-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-05-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-05-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-05-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-05-28,Partial,1,18:28,21:01,2.55,Maintenance,Operational,Yes,Zone 3,0.0
+2025-05-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-05-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-05-31,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-06-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-06-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-06-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-06-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-06-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-06-08,Partial,1,13:05,14:47,1.71,Maintenance,Operational,Yes,Zone 3,1.0
+2025-06-09,Partial,1,17:48,20:24,2.6,Power Interruption,Fault,No,Zone 1,0.0
+2025-06-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-06-11,Partial,1,05:57,06:17,0.34,Power Interruption,Fault,No,Zone 1,1.0
+2025-06-12,Partial,1,16:41,19:04,2.39,Leakage,Operational,No,Zone 2,1.0
+2025-06-13,Partial,1,05:32,08:18,2.78,Power Interruption,Fault,No,Zone 3,1.0
+2025-06-14,Partial,1,06:42,08:04,1.37,Leakage,Operational,No,Zone 3,1.0
+2025-06-15,Not Available,1,13:27,17:41,4.24,Low Water Level,Operational,Yes,Zone 3,1.0
+2025-06-16,Partial,1,12:47,13:55,1.14,Power Interruption,Fault,No,Zone 4,1.0
+2025-06-17,Partial,1,13:32,15:48,2.27,Maintenance,Operational,Yes,Zone 3,0.0
+2025-06-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-06-19,Partial,1,18:07,22:00,3.89,Pump Failure,Fault,Yes,Zone 1,0.0
+2025-06-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-06-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-06-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-06-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-06-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-06-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-06-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-07-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-07-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-07-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-07-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-12,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-07-13,Not Available,1,11:04,17:21,6.29,Power Interruption,Fault,No,Zone 2,1.0
+2025-07-14,Partial,1,11:49,12:15,0.44,Pump Failure,Fault,No,Zone 2,1.0
+2025-07-15,Partial,1,10:30,11:11,0.69,Low Water Level,Operational,No,Zone 4,0.0
+2025-07-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-07-20,Partial,1,14:09,18:01,3.87,Power Interruption,Fault,No,Zone 4,0.0
+2025-07-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-07-23,Partial,1,18:50,20:54,2.08,Pump Failure,Fault,No,Zone 4,0.0
+2025-07-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-07-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-07-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-07-31,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-08-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-08-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-08-04,Not Available,1,15:55,20:52,4.96,Pump Failure,Fault,No,Zone 4,0.0
+2025-08-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-08-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-08-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-09,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-08-11,Partial,1,10:10,14:01,3.85,Pump Failure,Fault,No,Zone 2,1.0
+2025-08-12,Not Available,1,07:08,11:35,4.46,Maintenance,Operational,Yes,Zone 3,1.0
+2025-08-13,Partial,1,14:58,16:19,1.36,Power Interruption,Fault,No,Zone 4,0.0
+2025-08-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-08-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-08-18,Partial,1,17:57,18:57,1.01,Leakage,Operational,No,Zone 3,0.0
+2025-08-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-08-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-08-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-08-22,Partial,1,09:52,11:59,2.12,Power Interruption,Fault,No,Zone 4,0.0
+2025-08-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-08-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-08-25,Partial,1,11:49,13:34,1.75,Low Water Level,Operational,Yes,Zone 1,1.0
+2025-08-26,Partial,1,10:39,14:13,3.58,Power Interruption,Fault,No,Zone 4,0.0
+2025-08-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-08-28,Not Available,1,16:26,00:13,7.79,Power Interruption,Fault,No,Zone 1,0.0
+2025-08-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-08-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-08-31,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-09-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-06,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-09-08,Partial,1,12:59,13:40,0.69,Pump Failure,Fault,No,Zone 4,1.0
+2025-09-09,Partial,1,10:29,10:59,0.51,Low Water Level,Operational,No,Zone 4,1.0
+2025-09-10,Partial,1,12:01,13:07,1.1,Pump Failure,Fault,No,Zone 4,0.0
+2025-09-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-12,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-09-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-09-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-09-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-09-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-09-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-09-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-09-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-09-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-09-23,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-09-24,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-09-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-27,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-09-28,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-29,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-09-30,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-01,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-10-02,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-03,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-04,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-10-05,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,1.0
+2025-10-06,Partial,1,05:14,06:41,1.46,Maintenance,Operational,Yes,Zone 3,0.0
+2025-10-07,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-08,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,1.0
+2025-10-09,Partial,1,09:53,12:45,2.87,Power Interruption,Fault,Yes,Zone 3,0.0
+2025-10-10,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-11,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,1.0
+2025-10-12,Partial,1,06:30,07:40,1.18,Power Interruption,Fault,No,Zone 1,0.0
+2025-10-13,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-14,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-15,Available,0,,,0.0,No Interruption,Operational,No,Zone 4,0.0
+2025-10-16,Available,0,,,0.0,No Interruption,Operational,No,Zone 3,0.0
+2025-10-17,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-18,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-19,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-20,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
+2025-10-21,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-22,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,1.0
+2025-10-23,Partial,1,07:55,11:36,3.69,Power Interruption,Fault,Yes,Zone 1,1.0
+2025-10-24,Not Available,1,08:35,14:33,5.98,Low Water Level,Operational,No,Zone 2,0.0
+2025-10-25,Available,0,,,0.0,No Interruption,Operational,No,Zone 1,0.0
+2025-10-26,Available,0,,,0.0,No Interruption,Operational,No,Zone 2,0.0
